@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.header{
+    width: 100%;
+    max-width: 1550px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.logo{
+    display: flex;
+    align-items: center;
+}
+.logo img{
+   padding-left: 40px;
+}
+.logo span{
+    color: #202020;
+    font-size: 25px;
+    font-weight: 700;
+    padding-left: 20px;
+}
+.menu{
+    display: flex;
+    align-items: center;
+    padding-right: 40px;
+}
+.menu li{
+    margin-left: 35px;
+    list-style: none;
+}
+.menu li a{
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 700;
+    color: #202020;
+}
+.logo-btn{
+    border: none;
+    background: #5528FF;
+    padding: 12px;
+    border-radius: 5px;
+    color: white;
+    font-weight: 700;
+    font-size: 15px;
+}
+.page{
+    padding-top: 80px;
+    padding-bottom: 100px;
+    position: relative;
+}
+.wrap{
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+    padding-left: 45px;
+    padding-right: 45px;
+}
+.title{
+    font-size: 40px;
+    color: #202020;
+    padding-bottom: 40px;
+}
+.text{
+    line-height: 38px;
+    font-size: 28px;
+    color: #4F4F4F;
+}
+.page-btn{
+    background-color: #5528FF;
+    margin-top: 50px;
+    font-size: 25px;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 10px;
+    width: 200px;
+}
+.page-top{
+    border-top: 1px solid #C2C2C2;
+}
+.page h2{
+    position: absolute;
+    top: -20px;
+    background-color: white;
+    padding: 5px 15px;
+    font-size: 25px;
+    text-transform: uppercase;
+    font-weight: 300;
+    color: #C2C2C2;
+}
+.service{
+    display: grid;
+    grid-template: 50% 50% / 50% 50%;
+    gap: 40px;
+}
+.service-item{
+    display: flex;
+    align-items: center;
+}
+.service-text h3{
+    font-size: 25px;
+    font-weight: 500;
+    padding-left: 55px;
+}
+.service-text p{
+    padding-left: 55px;
+    padding-top: 15px;
+    line-height: 25px;
+    color: #b2b2b2;
+}
+.clients{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 50px;
+}
+.team{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 50px;
+}
+.team-item{
+    display: flex;
+    align-items: center;
+}
+.team-img img{
+    border-radius: 50%;
+}
+.team-text{
+    margin-left: 20px;
+    line-height: 30px;
+}
+.team-text p{
+    color: #b2b2b2;
+}
+
